@@ -3,7 +3,7 @@ function Footer() {
 
   return (
     <footer className="footer">
-      <p>Mauro - {fechaActual}</p>
+      <p>Mauro Gonzalez</p>
     </footer>
   )
 }
